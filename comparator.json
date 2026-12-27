@@ -1,0 +1,29 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Q153.surplus_append",
+    "Q153.buffered_prefix_iff",
+    "Q153.buffered_append",
+    "Q153.buffered_ones",
+    "Q153.surplus_ones",
+    "Q153.buffered_first_two",
+    "Q153.buffered_insert_first_two",
+    "Q153.active_pair_smaller_wins",
+    "Q153.outranks_trans",
+    "Q153.stable_endpoint_winner",
+    "Q153.stable_unchanged_winner",
+    "Q153.restrict_winner",
+    "Q153.natural_intervening_contradiction",
+    "Q153.toggle_twice",
+    "Q153.toggle_card",
+    "Q153.signed_toggle",
+    "Q153.non_survivor_toggle",
+    "Q153.signed_survivor_identity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

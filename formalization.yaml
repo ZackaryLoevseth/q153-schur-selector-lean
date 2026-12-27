@@ -1,0 +1,199 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Buffered ballot and signed-survivor cancellation for Schur correspondence",
+    "description": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity. Graph-to-selector correspondence, Schur coefficients, counting repair and inverse maps are not formalized.",
+    "authors": [
+      "Zackary Loevseth"
+    ],
+    "responsible_maintainers": [
+      "Zackary Loevseth"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05E05",
+      "05A19"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Vertex labels and the Schur correspondence: a counting obstruction, a corrected selector, and inverse maps",
+      "authors": [
+        "Zackary Loevseth"
+      ],
+      "type": "other",
+      "location": "Companion manuscript, private draft dated December 2026; not yet assigned a public identifier.",
+      "relationship": "formalizes",
+      "note": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity. Graph-to-selector correspondence, Schur coefficients, counting repair and inverse maps are not formalized."
+    }
+  ],
+  "status": {
+    "scope": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity. Graph-to-selector correspondence, Schur coefficients, counting repair and inverse maps are not formalized.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "GPT (OpenAI)"
+        ],
+        "framework": "Codex",
+        "tool_setup": "Independent research lanes authored and ported Lean source, checked statement scope, and ran pinned Lean compilation and axiom checks."
+      }
+    ],
+    "notes": "Zackary Loevseth designed the orchestration and verification workflow."
+  },
+  "fidelity": {
+    "divergences": "Graph-to-selector correspondence, Schur coefficients, counting repair and inverse maps are not formalized. Exact hypotheses appear in Challenge and Solution."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewers": [
+      "GPT (OpenAI)"
+    ],
+    "notes": "Independent scoped correspondence review of base statements and direct pinned Lean compiler/axiom checks. Official Palomar comparator and registry review have not occurred."
+  },
+  "alignment": {
+    "statements": [
+      {
+        "source": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity.",
+        "lean": "Q153.surplus_append",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity.",
+        "lean": "Q153.buffered_prefix_iff",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity.",
+        "lean": "Q153.buffered_append",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity.",
+        "lean": "Q153.buffered_ones",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity.",
+        "lean": "Q153.surplus_ones",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity.",
+        "lean": "Q153.buffered_first_two",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity.",
+        "lean": "Q153.buffered_insert_first_two",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity.",
+        "lean": "Q153.active_pair_smaller_wins",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity.",
+        "lean": "Q153.outranks_trans",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity.",
+        "lean": "Q153.stable_endpoint_winner",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity.",
+        "lean": "Q153.stable_unchanged_winner",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity.",
+        "lean": "Q153.restrict_winner",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity.",
+        "lean": "Q153.natural_intervening_contradiction",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity.",
+        "lean": "Q153.toggle_twice",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity.",
+        "lean": "Q153.toggle_card",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity.",
+        "lean": "Q153.signed_toggle",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity.",
+        "lean": "Q153.non_survivor_toggle",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      },
+      {
+        "source": "Buffered ballot and selector arguments and the conditional finite signed-survivor identity.",
+        "lean": "Q153.signed_survivor_identity",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component; no claim of full manuscript theorem."
+      }
+    ]
+  },
+  "acknowledgements": "Lean 4 and Mathlib."
+}
